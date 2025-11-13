@@ -49,7 +49,7 @@ namespace MailNotification.Services
                     await client.SendAsync(message);
                     await client.DisconnectAsync(true);
 
-                    Console.WriteLine("✅ Email sent successfully!");
+                    Console.WriteLine("MailKit Email sent successfully!");
                 }
             
             }

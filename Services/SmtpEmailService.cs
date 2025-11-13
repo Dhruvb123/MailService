@@ -40,7 +40,7 @@ namespace MailNotification.Services
 
                 await smtpClient.SendMailAsync(mail);
 
-                Console.WriteLine("Email Sent");
+                Console.WriteLine("Smtp Email Sent");
             }
             catch (Exception ex) { 
                 Console.WriteLine(ex.ToString());
